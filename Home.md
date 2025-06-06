@@ -9,7 +9,31 @@ matrix.py is a lightweight and intuitive Python library for building bots on the
 - Built on [matrix-nio](https://github.com/matrix-nio/matrix-nio)
 
 # Getting Started
-... coming soon ...
+
+**Requirements**
+- Python 3.10+
+
+```
+pip install git+ssh://git@github.com:Code-Society-Lab/matrixpy.git
+```
+
+*Note*: It is recommended to use a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/) when installing python packages.
+
+
+```python
+from matrix import Bot, Context
+
+bot = Bot("https://matrix.org", prefix="!")
+
+
+@bot.command()
+async def ping(ctx: Context):
+  print(f"{ctx.sender} invoked {ctx.body} in room {ctx.room_id}.")
+  await ctx.send("Pong!")
+
+if __name__ == "__main__":
+    bot.start("@yourbot:matrix.org", "yourpassword")
+```
 
 # Resources
 
