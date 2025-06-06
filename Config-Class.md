@@ -19,18 +19,18 @@ Below are four common patterns for instantiating and configuring your bot. The f
 from matrixpy import Bot, Config
 
 # 1st way
-config = Config(username="@my-bot:matrix.org", password="my_secure_password")
-bot    = Bot(config)
+bot = Bot('examples/config.yaml')
 
 # 2nd way
-config = Config(config_path='examples/config.yaml')
-bot    = Bot(config)
-
-# 3rd way
 bot = Bot(username="@my-bot:matrix.org", password="my_secure_password")
 
+# 3rd way
+config = Config('examples/config.yaml')
+bot = Bot(config)
+
 # 4th way
-bot = Bot('examples/config.yaml')
+config = Config(username="@my-bot:matrix.org", password="my_secure_password")
+bot = Bot(config)
 ```
 > [!NOTE]
 >
