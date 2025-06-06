@@ -31,8 +31,8 @@ async def ping(ctx: Context):
   print(f"{ctx.sender} invoked {ctx.body} in room {ctx.room_id}.")
   await ctx.send("Pong!")
 
-if __name__ == "__main__":
-    bot.start("@yourbot:matrix.org", "yourpassword")
+
+bot.start("@yourbot:matrix.org", "yourpassword")
 ```
 
 # Resources
