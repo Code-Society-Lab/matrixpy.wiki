@@ -1,4 +1,4 @@
-# Config Class Documentation
+# Config Documentation
 
 This page provides the documentation of the Config class, which serves as a configuration handler for Matrix client settings. It explains the purpose of the class, its constructor parameters, and common usage patterns. Use this documentation to understand how to integrate and customize the Config class within your own `matrix.py` based bot.
 
