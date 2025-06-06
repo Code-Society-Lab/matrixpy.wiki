@@ -11,6 +11,13 @@ matrix.py is a lightweight and intuitive Python library for building bots on the
 # Getting Started
 ... coming soon ...
 
+# Resources
+
+Here's a list of resources that might be useful when working with **matrix.py**:
+- [Python's Doc](https://docs.python.org/3/)
+- [matrix-nio](https://github.com/matrix-nio/matrix-nio)
+- [Matrix Protocol](https://matrix.org/docs/chat_basics/matrix-for-im/)
+
 # Contributing
 We welcome everyone to contribute! 
 
