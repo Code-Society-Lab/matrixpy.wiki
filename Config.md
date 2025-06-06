@@ -14,7 +14,7 @@ The Config class centralizes all configuration related to connecting and authent
 In essence, you can either supply settings directly via keyword arguments when instantiating Config, or keep them in a YAML file and load them at runtime. If both are provided, values passed via **kwargs will act as defaults until overridden by the YAML file.
 
 ### Usage Ex
-Below are four common patterns for instantiating and configuring your bot. The first example loads the settings from a YAML file through the `Bot` instance, the second example uses keyword arguments directly through the `Bot` instance, the third example loads settings from a YAML file through the `Config` instance, and the fourth example uses direct keyword arguments.
+Below are two common patterns for instantiating and configuring your bot. The first example loads the settings from a YAML file through the `Bot` instance, and the second example uses keyword arguments directly through the `Bot` instance.
 
 ```py
 from matrixpy import Bot, Config
@@ -24,14 +24,6 @@ bot = Bot('examples/config.yaml')
 
 # 2nd way
 bot = Bot(username="@my-bot:matrix.org", password="my_secure_password")
-
-# 3rd way
-config = Config('examples/config.yaml')
-bot = Bot(config)
-
-# 4th way
-config = Config(username="@my-bot:matrix.org", password="my_secure_password")
-bot = Bot(config)
 ```
 > [!NOTE]
 >
