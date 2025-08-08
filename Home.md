@@ -35,6 +35,9 @@ async def ping(ctx: Context):
 bot.start()
 ```
 
+> [!warning]
+> Bots does not support encrypted rooms yet.  
+
 # Resources
 
 Here's a list of resources that might be useful when working with **matrix.py**:
