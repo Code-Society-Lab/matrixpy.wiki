@@ -21,9 +21,9 @@ pip install git+ssh://git@github.com:Code-Society-Lab/matrixpy.git
 
 
 ```python
-from matrix import Bot, Context
+from matrix import Bot, Context, Config
 
-bot = Bot(username="@gracehopper:matrix.org", password="grace1234")
+bot = Bot(config=Config(username="@gracehopper:matrix.org", password="grace1234"))
 
 
 @bot.command("ping")
