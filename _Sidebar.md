@@ -7,5 +7,7 @@
 ## Guides
 - [Events](https://github.com/Code-Society-Lab/matrixpy/wiki/Events)
 - [Commands](https://github.com/Code-Society-Lab/matrixpy/wiki/Commands)
-- [Groups](https://github.com/Code-Society-Lab/matrixpy/wiki/Groups)
+  - [Groups](https://github.com/Code-Society-Lab/matrixpy/wiki/Groups)
+  - [Checks](https://github.com/Code-Society-Lab/matrixpy/wiki/Checks)
+- [Error Handling](https://github.com/Code-Society-Lab/matrixpy/wiki/Handle-Error)
 - [Configuration](https://github.com/Code-Society-Lab/matrixpy/wiki/Configuration)
