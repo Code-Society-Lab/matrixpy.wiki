@@ -117,3 +117,6 @@ Commands can accept arguments, which are automatically parsed from the user's me
 async def say(ctx: Context, *, text: str):
     await ctx.send(text)
 ```
+
+> [!warning]
+> Bots do not support encrypted rooms yet.
