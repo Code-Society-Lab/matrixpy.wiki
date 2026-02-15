@@ -111,7 +111,7 @@ async def greet(ctx, name: str):
 **Usage:** `!greet Alice` → Bot responds: `Hello, Alice!`
 
 #### Type Hints are Important!
-Type hints tell commands what type of data to expect and how to convert the text into that type. Without them all values are treated as string.
+Type hints tell commands what type of data to expect and how to convert the text into that type.
 
 ```python
 @bot.command()
