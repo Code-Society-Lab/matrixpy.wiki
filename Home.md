@@ -22,12 +22,7 @@ Create a config.yaml:
 ```yaml
 USERNAME: "@yourbot:matrix.org"
 PASSWORD: "your_password"
-```python
-from matrix import Bot, Context
-
-bot = Bot(config="config.yaml")
 ```
-
 
 ### Create the Bot
 ```python
