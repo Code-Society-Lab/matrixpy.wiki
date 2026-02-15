@@ -4,5 +4,6 @@
   - [Contributing](https://github.com/Code-Society-Lab/matrixpy/wiki#contributing)
 - [Introduction](https://github.com/Code-Society-Lab/matrixpy/wiki/Introduction) — [Quick Start](https://github.com/Code-Society-Lab/matrixpy/wiki#quick-start)
 
-## Reference
+## Guides
+- [Command](<https://github.com/Code-Society-Lab/matrixpy/wiki/Commands>
 - [Configuration](https://github.com/Code-Society-Lab/matrixpy/wiki/Configuration)
