@@ -51,7 +51,7 @@ async def ping(ctx: Context):
 # Respond to !say <text>
 @bot.command()
 async def say(ctx: Context, *, text: str):
-    await ctx.send(text)=
+    await ctx.send(text)
 ```
 - Commands automatically parse arguments from messages.
 - The command name defaults to the function name but can be customized.
