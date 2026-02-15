@@ -6,7 +6,7 @@ Matrix.py is built on top of the popular Matrix client library [matrix-nio](<htt
 # Prerequisites
 Before using Matrixpy, you should have:
 - Python 3.10 or higher installed.
-- A Matrix account to act as the bot's identity.
+- A [Matrix account](https://matrix.org/docs/chat_basics/matrix-for-im/#creating-a-matrix-account) to act as the bot's identity.
 
 # Installation
 
