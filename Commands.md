@@ -138,16 +138,6 @@ async def greet(ctx, name: str = "everyone"):
 - `!greet Alice` → "Hello, Alice! 👋"
 - `!greet` → "Hello, everyone! 👋"
 
-### What Happens With Missing Parameters?
-If a required parameter is missing, Matrix.py raises a `MissingArgumentError`:
-```python
-@bot.command()
-async def divide(ctx, a: int, b: int):
-    result = a / b
-    await ctx.reply(f"{a} / {b} = {result}")
-```
-**Usage:** `!divide 10` → Error! Missing parameter `b`
-
 ### Variable Number of Arguments
 What if you want to accept any number of arguments?
 ```python
@@ -158,4 +148,14 @@ async def join(ctx, *words: str):
     await ctx.reply(result)
 ```
 **Usage:** `!join Hello world from Matrix` → "Hello world from Matrix"
+
+### What Happens With Missing Parameters?
+If a required parameter is missing, Matrix.py raises a `MissingArgumentError`:
+```python
+@bot.command()
+async def divide(ctx, a: int, b: int):
+    result = a / b
+    await ctx.reply(f"{a} / {b} = {result}")
+```
+**Usage:** `!divide 10` → Error! Missing parameter `b`
 
