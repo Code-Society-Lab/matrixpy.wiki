@@ -17,7 +17,7 @@ When a user sends this message, your bot:
 4. Passes Alice as a parameter to that function
 
 #### Command vs Regular Message
-Your bot receives ALL messages in rooms it's in, but only processes messages that start with the prefix as commands. Regular messages are ignored (unless you specifically handle them with event handlers, which are covered [here]() ).
+Your bot receives ALL messages in rooms it's in, but only processes messages that start with the prefix as commands. Regular messages are ignored (unless you specifically handle them with event handlers, which are covered [here](https://github.com/Code-Society-Lab/matrixpy/wiki/Events)).
 
 # Creating Your First Command
 Let's create a simple command that responds with "Pong 🏓" when someone types `!ping`.
