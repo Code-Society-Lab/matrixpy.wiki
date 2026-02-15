@@ -9,5 +9,5 @@
 - [Commands](https://github.com/Code-Society-Lab/matrixpy/wiki/Commands)
   - [Groups](https://github.com/Code-Society-Lab/matrixpy/wiki/Groups)
   - [Checks](https://github.com/Code-Society-Lab/matrixpy/wiki/Checks)
-- [Error Handling](https://github.com/Code-Society-Lab/matrixpy/wiki/Handle-Error)
+- [Error Handling](https://github.com/Code-Society-Lab/matrixpy/wiki/Error-Handling)
 - [Configuration](https://github.com/Code-Society-Lab/matrixpy/wiki/Configuration)
