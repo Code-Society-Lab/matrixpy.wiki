@@ -127,7 +127,7 @@ Matrix.py Automatically converts:
 - "42" converts to int → 42
 - "3.14" converts to float → 3.14
 
-#### Optional Parameters:
+### Optional Parameters
 Sometimes you want a parameter to be optional:
 ```python
 @bot.command(description="Greets someone, or everyone")
@@ -138,7 +138,7 @@ async def greet(ctx, name: str = "everyone"):
 - `!greet Alice` → "Hello, Alice! 👋"
 - `!greet` → "Hello, everyone! 👋"
 
-#### What Happens With Missing Parameters?
+### What Happens With Missing Parameters?
 If a required parameter is missing, Matrix.py raises a `MissingArgumentError`:
 ```python
 @bot.command()
@@ -148,7 +148,7 @@ async def divide(ctx, a: int, b: int):
 ```
 **Usage:** `!divide 10` → Error! Missing parameter `b`
 
-#### Variable Number of Arguments
+### Variable Number of Arguments
 What if you want to accept any number of arguments?
 ```python
 @bot.command(description="Joins words together")
