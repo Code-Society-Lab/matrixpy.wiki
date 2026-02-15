@@ -18,7 +18,7 @@ Install Matrix.py:
 pip install matrix-python
 ```
 
-Create a config.yaml:
+Create a `config.yaml`:
 ```yaml
 USERNAME: "@yourbot:matrix.org"
 PASSWORD: "your_password"
