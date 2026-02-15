@@ -80,11 +80,9 @@ Here's a list of resources that might be useful when working with **matrix.py**:
 - [Matrix Protocol](https://matrix.org/docs/chat_basics/matrix-for-im/)
 
 # Contributing
-We welcome everyone to contribute! 
-
-Whether it's fixing bugs, suggesting features, or improving the docs, every bit helps.
-- Submit an issue
-- Open a pull request
-- Or hop into our Matrix or [Discord community](https://discord.gg/code-society-823178343943897088) and say hi!
+We any contributions, whether it's fixing bugs, suggesting features, or improving the docs, every bit helps:
+- [Submit an issue](https://github.com/Code-Society-Lab/matrixpy/issues)
+- [Open a pull request](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project)
+- Or hop into our [Matrix](https://matrix.to/#/#codesociety:matrix.org) or [Discord community](https://discord.gg/code-society-823178343943897088) and say hi!
 
 If you intend to contribute, please read the [CONTRIBUTING.md](https://github.com/Code-Society-Lab/matrixpy/blob/main/CONTRIBUTING.md) first. Additionally, **every contributor** is expected to follow the [code of conduct](https://github.com/Code-Society-Lab/matrixpy/blob/main/CODE_OF_CONDUCT.md).
