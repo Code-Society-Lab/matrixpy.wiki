@@ -98,3 +98,15 @@ async def handle_cooldown(error):
     # You can send a message here if you have access to context
     print(f"Cooldown hit! Wait {wait_time} seconds")
 ```
+
+
+# Hooks
+```python
+@command.before_invoke
+async def before(ctx):
+    # Runs before command
+
+@command.after_invoke
+async def after(ctx):
+    # Runs after command succeeds
+```
