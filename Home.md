@@ -70,9 +70,6 @@ bot.run()
 - Reply to `!ping` with `Pong!` 
 - Echo messages with `!say <text>`
 
-> [!warning]
-> Bots does not support encrypted rooms yet.  
-
 # Resources
 Here's a list of resources that might be useful when working with **matrix.py**:
 - [Python's Doc](https://docs.python.org/3/)
