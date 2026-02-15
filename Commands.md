@@ -108,7 +108,7 @@ Add parameters to your command function after ctx:
 async def greet(ctx, name: str):
     await ctx.reply(f"Hello, {name}!")
 ```
-Usage: `!greet Alice` → Bot responds: `Hello, Alice!`
+**Usage:** `!greet Alice` → Bot responds: `Hello, Alice!`
 
 #### Type Hints are Important!
 Notice the `: int` after `a` and `b`? These are type hints that tell commands:
