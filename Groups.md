@@ -1,0 +1,55 @@
+# What is a Command Group?
+A command group is a special type of commands that groups multiple commands together.
+
+Instead of having:
+- `!math_add`
+- `!math_subtract`
+- `!math_multiply`
+
+You can have:
+- `!math add`
+- `!math subtract`
+- `!math multiply`
+
+Groups are specially useful for:
+- **Organization**: Related commands are grouped logically
+- **Shorter names**: `add` instead of `math_add`
+- **Help system**: Groups appear together in help menus
+- **Namespace**: Prevents command name conflicts
+
+# Creating a Group
+```python
+@bot.group(description="Mathematical operations")
+async def math(ctx):
+    # This runs when someone types just "!math"
+    await ctx.reply("Available commands: add, subtract, multiply")
+```
+
+# Adding Commands to the Group
+Use the group name as a decorator:
+```python
+@math.command(description="Adds two numbers")
+async def add(ctx, a: int, b: int):
+    result = a + b
+    await ctx.reply(f"{a} + {b} = {result}")
+
+
+@math.command(description="Subtracts two numbers")
+async def subtract(ctx, a: int, b: int):
+    result = a - b
+    await ctx.reply(f"{a} - {b} = {result}")
+
+
+@math.command(description="Multiplies two numbers")
+async def multiply(ctx, a: int, b: int):
+    result = a * b
+    await ctx.reply(f"{a} × {b} = {result}")
+```
+
+### How Users Interact with Groups
+
+| Command | Result |
+|---------|--------|
+| `!math` | Calls the group function itself |
+| `!math add 5 3` | Calls the `add` subcommand |
+| `!math subtract 10 4` | Calls the `subtract` subcommand |
