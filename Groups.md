@@ -5,13 +5,15 @@ Instead of having:
 - `!math_add`
 - `!math_subtract`
 - `!math_multiply`
+- `!math_divide`
 
 You can have:
 - `!math add`
 - `!math subtract`
 - `!math multiply`
+- `!math divide`
 
-Groups are specially useful for:
+Groups are especially useful for:
 - **Organization**: Related commands are grouped logically
 - **Shorter names**: `add` instead of `math_add`
 - **Help system**: Groups appear together in help menus
@@ -22,7 +24,7 @@ Groups are specially useful for:
 @bot.group(description="Mathematical operations")
 async def math(ctx):
     # This runs when someone types just "!math"
-    await ctx.reply("Available commands: add, subtract, multiply")
+    await ctx.reply("Available commands: add, subtract, multiply, divide")
 ```
 
 # Adding Commands to the Group
@@ -44,12 +46,19 @@ async def subtract(ctx, a: int, b: int):
 async def multiply(ctx, a: int, b: int):
     result = a * b
     await ctx.reply(f"{a} × {b} = {result}")
+
+@math.command(description="Multiplies two numbers")
+async def multiply(ctx, a: int, b: int):
+    result = a / b
+    await ctx.reply(f"{a} / {b} = {result}")
 ```
 
 ### How Users Interact with Groups
 
 | Command | Result |
 |---------|--------|
-| `!math` | Calls the group function itself |
-| `!math add 5 3` | Calls the `add` subcommand |
-| `!math subtract 10 4` | Calls the `subtract` subcommand |
+| `!math` | Available commands: add, subtract, multiply, divide |
+| `!math add 5 3` | 5 + 3 = 8 |
+| `!math subtract 10 4` | 10 - 4 = 6 |
+| `!math multiply 10 4` | 10 * 4 = 40 |
+| `!math divide 10 2` | 10 / 2 = 5 |
