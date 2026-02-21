@@ -64,12 +64,13 @@ async def multiply(ctx: Context, a: int, b: int):
 | `!math divide 10 2` | 10 / 2 = 5 |
 
 
-# Create Group in a separate module
-As your groups grow in size, you might want to extract them in their own modules. To do that, you can use the `@group` factory to define group without adding them to the bot automatically.
+# Organizing Groups in Separate Modules
+As your bot grows, you'll want to organize related commands into separate files. The `@group` factory function makes this easy by creating groups that can be imported and registered later.
 
+Create a file for your group (e.g., `groups/math_group.py`):
 ```python
-# math_group.py
-from matrix import Context, group
+# groups/math_group.py
+from matrix import group
 
 
 @group("math", description="Mathematical operations")
@@ -85,17 +86,26 @@ async def add(ctx: Context, a: int, b: int):
 ...
 ```
 
-Then, from your bot you can register this group:
+### Registering the Group in Your Bot
+
+Import and register the group in your main bot file:
 ```python
 # bot.py
 from matrix import Bot
-from math_group import math
+from groups.math_group import math
 
-bot = Bot(...)
-
+bot = Bot(config="config.yaml")
 
 ...
 
-
 bot.register_group(math)
+
+bot.start()
 ```
+
+### Why Use Separate Modules?
+
+- **Better organization** - Related commands are grouped together
+- **Easier maintenance** - Each file has a single responsibility
+- **Reusability** - Groups can be shared across multiple bots
+- **Cleaner code** - Main bot file stays focused and readable
