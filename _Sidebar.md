@@ -10,4 +10,5 @@
   - [Checks](https://github.com/Code-Society-Lab/matrixpy/wiki/Checks)
 - [Events](https://github.com/Code-Society-Lab/matrixpy/wiki/Events)
 - [Error Handling](https://github.com/Code-Society-Lab/matrixpy/wiki/Error-Handling)
+- [Bigger Bot](https://github.com/Code-Society-Lab/matrixpy/wiki/Bigger-Bot)
 - [Configuration](https://github.com/Code-Society-Lab/matrixpy/wiki/Configuration)
