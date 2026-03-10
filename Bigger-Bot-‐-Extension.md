@@ -56,7 +56,7 @@ async def kick(ctx: Context, username: str) -> None:
 
 @extension.event
 def on_member_ban(event: Event) -> None:
-    # Delete recent messages from the banned user
+    # Triggered when a user is banned
     ...
 ```
 
