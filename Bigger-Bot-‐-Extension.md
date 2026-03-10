@@ -65,7 +65,7 @@ def on_member_ban(event: Event) -> None:
 To use an extension, import it and pass it to `bot.load_extension()`:
 
 ```python
-from matrix import Bot
+from matrix import Bot, Context
 from bot.extensions.moderation import extension as moderation_extension
 from bot.extensions.weather import extension as weather_extension
 from bot.extensions.dev import extension as dev_extension
