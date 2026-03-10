@@ -1,4 +1,4 @@
-# Bigger Bot
+# Bigger Bot - Extension
 
 As your bot grows, keeping everything in a single file becomes harder to manage. That's where `Extension` comes in, it lets you split your code into separate modules.
 
