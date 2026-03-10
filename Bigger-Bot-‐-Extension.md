@@ -37,6 +37,7 @@ Below is a basic definition of a `moderation` extension. It registers two comman
 
 ```python
 from matrix import Extension, Context, Event
+from nio import RoomMemberEvent
 from bot.helpers import is_admin
 
 extension = Extension("moderation")
@@ -55,7 +56,7 @@ async def kick(ctx: Context, username: str) -> None:
 
 
 @extension.event
-def on_member_ban(event: Event) -> None:
+def on_member_ban(event: RoomMemberEvent) -> None:
     # Triggered when a user is banned
     ...
 ```
