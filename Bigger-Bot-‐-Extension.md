@@ -36,7 +36,7 @@ An `Extension` is a mechanism that lets you split your bot's functionality acros
 Below is a basic definition of a `moderation` extension. It registers two commands, `ban` and `kick`, and an event handler for `on_member_ban`:
 
 ```python
-from matrix import Extension, Context, Event
+from matrix import Extension, Context
 from nio import RoomMemberEvent
 from bot.helpers import is_admin
 
