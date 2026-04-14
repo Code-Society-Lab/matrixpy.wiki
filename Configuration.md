@@ -60,3 +60,31 @@ This is useful for dynamic setups or scripts where configuration files aren’t 
 - If no file is provided, values passed via constructor parameters (username, password, etc.) are used.
 - The default homeserver URL is https://matrix.org if none is specified.
 - A command prefix is always set, either via YAML or defaulting to "!".
+
+## Environment Variables
+
+### Overview
+Matrix.py supports environment variable substitution in YAML configuration files using the ${VAR_NAME} syntax. This feature is powered by [EnvYAML](https://pypi.org/project/envyaml/), which allows you to keep sensitive information (like passwords and tokens) out of your repository and manage configuration across different environments.
+
+### Usage
+When loading a configuration from a YAML file, you can reference environment variables using the ${VARIABLE_NAME} syntax:
+```yaml
+HOMESERVER: https://matrix.org
+USERNAME: @yourbot:matrix.org
+PASSWORD: ${BOT_PASSWORD}
+TOKEN: ${BOT_TOKEN}
+PREFIX: !
+```
+When the config file is loaded, EnvYAML will automatically substitute ${BOT_PASSWORD} and ${BOT_TOKEN} with the corresponding environment variable values.
+
+### Example
+```yaml
+HOMESERVER: ${MATRIX_HOMESERVER:-https://matrix.org}
+USERNAME: ${MATRIX_USERNAME}
+PASSWORD: ${MATRIX_PASSWORD}
+PREFIX: !
+
+custom_section:
+  api_key: ${API_KEY}
+  debug_mode: ${DEBUG_MODE:-false}
+```
