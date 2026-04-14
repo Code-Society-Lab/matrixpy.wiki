@@ -71,7 +71,7 @@ You can also use the string event name:
 @bot.event(event_spec="on_message")
 async def log_all_messages(room, event):
     """Using string event name"""
-    print(f"Message logged: {event.body}")
+    logging.info(f"Message logged: {event.body}")
 ```
 This is useful when you want multiple handlers for the same event type.
 
@@ -85,7 +85,7 @@ from nio import RoomMessageText
 @bot.event(event_spec=RoomMessageText)
 async def my_custom_message_handler(room, event):
     """Custom function name, explicit event type"""
-    print(f"Message: {event.body}")
+    room.send(f"Message: {event.body}")
 ```
 
 This is useful when you want:
@@ -97,7 +97,7 @@ This is useful when you want:
 ### Understanding the Parameters
 Every event handler receives two parameters:
 
-**1. `room` - The MatrixRoom object**
+**1. `room` - The Room object**
 - Contains information about the room where the event occurred
 - Common attributes:
   - `room.room_id` - Unique room identifier (e.g., `"!abc123:example.com"`)
@@ -105,6 +105,8 @@ Every event handler receives two parameters:
   - `room.display_name` - Display name of the room
   - `room.topic` - Room topic/description
   - `room.member_count` - Number of members in the room
+
+https://github.com/Code-Society-Lab/matrixpy/blob/main/matrix%2Froom.py
 
 **2. `event` - The Event object**
 - Contains information about what happened
