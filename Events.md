@@ -105,7 +105,7 @@ Every event handler receives two parameters:
   - `room.display_name` - Display name of the room
   - `room.topic` - Room topic/description
   - `room.member_count` - Number of members in the room
-- Allow you to interact with the room, for example send a message (`room.send("hello world")` - [Source](https://github.com/Code-Society-Lab/matrixpy/blob/main/matrix%2Froom.py)
+- Allow you to interact with the room, for example send a message (`room.send("hello world"`) - [Source](https://github.com/Code-Society-Lab/matrixpy/blob/main/matrix%2Froom.py)
 
 **2. `event` - The Event object**
 - Contains information about what happened
