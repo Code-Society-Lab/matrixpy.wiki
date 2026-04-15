@@ -28,7 +28,7 @@ PASSWORD: "your_password"
 ```python
 from matrix import Bot, Context, Config
 
-bot = Bot(config="config.yaml")
+bot = Bot()
 ```
 
 ### Handle Event
@@ -58,7 +58,14 @@ async def say(ctx: Context, *, text: str):
 
 ### Run the Bot
 ```python
-bot.run()
+bot.start(config="config.yaml")
+
+# or
+
+bot.start(config=Config(
+    username="...",
+    password="..."
+))
 ```
 - Now your bot will:
 - Log all messages
