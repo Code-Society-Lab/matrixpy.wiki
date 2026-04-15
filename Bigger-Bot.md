@@ -71,7 +71,7 @@ from bot.extensions.moderation import extension as moderation_extension
 from bot.extensions.weather import extension as weather_extension
 from bot.extensions.dev import extension as dev_extension
 
-bot = Bot(config="config.yml")
+bot = Bot()
 
 
 @bot.command(description="Respond with 'Pong!'")
@@ -86,7 +86,7 @@ bot.load_extension(weather_extension)
 if in_dev:
     bot.load_extension(dev_extension)
 
-bot.start()
+bot.start(config="config.yml")
 ```
 
 Your bot now has three extensions registered: `moderation`, `weather`, and `dev` (the last one only in development).
