@@ -88,12 +88,15 @@ For example, to react whenever a message is sent:
 from matrix import Bot, Context
 from matrix.bot import MatrixRoom, RoomMessageText 
 
-bot = Bot(config="config.yaml")
+bot = Bot()
 
 
 @bot.event
 async def on_message(matrix_room: MatrixRoom, event: RoomMessageText):
     print(f"Message received from {event.sender}: {event.body}")
+
+
+bot.start(config="config.yaml")
 ```
 
 ### Registering Commands
