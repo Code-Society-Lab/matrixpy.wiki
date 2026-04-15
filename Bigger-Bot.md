@@ -86,10 +86,10 @@ bot.load_extension(weather_extension)
 if in_dev:
     bot.load_extension(dev_extension)
 
+
 bot.start(config="config.yml")
 ```
 
 Your bot now has three extensions registered: `moderation`, `weather`, and `dev` (the last one only in development).
-
 
 You can also unload an extension using `bot.unload_extension()`
