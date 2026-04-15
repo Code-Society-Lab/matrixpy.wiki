@@ -31,9 +31,7 @@ If a YAML file is provided, it loads values from that file. Otherwise, configura
 ### Load From YAML
 
 ```python
-from matrix import Bot
-
-bot = Bot(config="config.yaml")
+bot.start(config="config.yaml")
 ```
 This method loads the configuration from the YAML file and initializes the bot with those settings.
 
@@ -42,9 +40,7 @@ This method loads the configuration from the YAML file and initializes the bot w
 You can also configure the bot programmatically without a YAML file:
 
 ```python
-from matrix import Bot, Config
-
-bot = Bot(
+bot.start(
     config=Config(
         homeserver="https://matrix.org",
         username="@yourbot:matrix.org",
