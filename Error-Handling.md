@@ -11,12 +11,9 @@ Matrix.py has several built-in error types:
 | `CooldownError` | User hit rate limit |
 | `CommandNotFoundError` | Command doesn't exist |
 
-# Bot-Level Error Handling
+# Bot/Extension-Level Error Handling
 Handle errors across _all_ commands:
 ```python
-from matrix.errors import MissingArgumentError, CheckError, CooldownError
-
-
 @bot.error(MissingArgumentError)
 async def missing_arg_handler(error):
     """Handles missing arguments for any command"""
@@ -38,6 +35,33 @@ async def cooldown_handler(error):
     print(f"⏳ On cooldown! Retry in {retry_after} seconds")
 ```
 
+## Getting Context
+By default, error handlers receive only the error object.
+
+If you need access to the command context (for example, to reply to the user), enable it by setting context=True.
+
+When enabled, the handler will receive the command context as the first argument, followed by the error.
+
+```python
+@bot.error(MissingArgumentError, context=True)
+async def missing_arg_handler(ctx, error):
+    param_name = error.param.name
+    ctx.reply(f"❌ Missing required parameter: {param_name}")
+```
+
+# Extension-Level Example
+The same pattern works for extensions:
+```python
+@extension.error(MissingArgumentError)
+async def missing_arg_handler(error):
+    param_name = error.param.name
+    print(f"❌ Missing required parameter: {param_name}")
+
+@extension.error(MissingArgumentError, context=True)
+async def missing_arg_handler(ctx, error):
+    param_name = error.param.name
+    ctx.reply(f"❌ Missing required parameter: {param_name}")
+```
 
 # Command-Level Error Handling
 Handle errors for a specific command:
