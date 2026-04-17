@@ -1,17 +1,7 @@
 # Handling Errors
-Errors happen! A user might provide invalid input, your API might fail, or someone might misuse a command. Let's make your bot handle these gracefully. 
+Errors happen! A user might provide invalid input, your API might fail, or someone might misuse a command. Let's make your bot handle these gracefully through error handlers. 
 
-# Types of Errors
-Matrix.py has several built-in error types:
-
-| Error | When It Happens |
-|-------|-----------------|
-| `MissingArgumentError` | Required parameter not provided |
-| `CheckError` | A check function returned `False` |
-| `CooldownError` | User hit rate limit |
-| `CommandNotFoundError` | Command doesn't exist |
-
-However, error handlers can handle any type of exception, built-in by Python, from matrix.py or any other libraries.
+Error handlers can handle any type of exception, built-in by Python, from matrix.py or any other libraries.
 
 # Bot-Level Error Handling
 Handle errors across _all_ commands:
@@ -86,3 +76,13 @@ async def handle_divide_errors(ctx, error):
     else:
         await ctx.reply(f"❌ An error occurred: {error}")
 ```
+
+# Matrix Common Error Types
+Matrix.py has several built-in error types:
+
+| Error | When It Happens |
+|-------|-----------------|
+| `MissingArgumentError` | Required parameter not provided |
+| `CheckError` | A check function returned `False` |
+| `CooldownError` | User hit rate limit |
+| `CommandNotFoundError` | Command doesn't exist |
