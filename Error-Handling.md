@@ -50,7 +50,7 @@ async def missing_arg_handler(ctx, error):
     await ctx.reply(f"❌ Missing required parameter: {param_name}")
 ```
 
-# Extension-Level Example
+# Extension-Level Error Handling
 The same pattern works for extensions:
 ```python
 @extension.error(MissingArgumentError)
