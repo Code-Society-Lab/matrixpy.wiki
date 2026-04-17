@@ -45,8 +45,9 @@ When enabled, the handler will receive the command context as the first argument
 ```python
 @bot.error(MissingArgumentError, context=True)
 async def missing_arg_handler(ctx, error):
+    """Handles missing arguments for any command"""
     param_name = error.param.name
-    ctx.reply(f"❌ Missing required parameter: {param_name}")
+    await ctx.reply(f"❌ Missing required parameter: {param_name}")
 ```
 
 # Extension-Level Example
@@ -54,13 +55,15 @@ The same pattern works for extensions:
 ```python
 @extension.error(MissingArgumentError)
 async def missing_arg_handler(error):
+    """Handles missing arguments for any command"""
     param_name = error.param.name
     print(f"❌ Missing required parameter: {param_name}")
 
 @extension.error(MissingArgumentError, context=True)
 async def missing_arg_handler(ctx, error):
+    """Handles missing arguments for any command"""
     param_name = error.param.name
-    ctx.reply(f"❌ Missing required parameter: {param_name}")
+    await ctx.reply(f"❌ Missing required parameter: {param_name}")
 ```
 
 # Command-Level Error Handling
