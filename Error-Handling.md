@@ -84,24 +84,3 @@ async def handle_divide_errors(ctx, error):
     else:
         await ctx.reply(f"❌ An error occurred: {error}")
 ```
-
-### Handling Specific Exceptions
-You can handle specific exception types:
-
-```python
-@bot.command()
-async def risky(ctx):
-    raise ValueError("Something went wrong!")
-
-
-@risky.error(ValueError)
-async def handle_value_error(ctx, error):
-    """Only handles ValueError"""
-    await ctx.reply(f"Value error: {error}")
-
-
-@risky.error(TypeError)
-async def handle_type_error(ctx, error):
-    """Only handles TypeError"""
-    await ctx.reply(f"Type error: {error}")
-```
