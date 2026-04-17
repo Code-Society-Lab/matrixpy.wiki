@@ -11,7 +11,7 @@ Matrix.py has several built-in error types:
 | `CooldownError` | User hit rate limit |
 | `CommandNotFoundError` | Command doesn't exist |
 
-# Bot/Extension-Level Error Handling
+# Bot-Level Error Handling
 Handle errors across _all_ commands:
 ```python
 @bot.error(MissingArgumentError)
@@ -35,7 +35,7 @@ async def cooldown_handler(error):
     print(f"⏳ On cooldown! Retry in {retry_after} seconds")
 ```
 
-## Getting Context
+### Getting the Context
 By default, error handlers receive only the error object.
 
 If you need access to the command context (for example, to reply to the user), enable it by setting context=True.
