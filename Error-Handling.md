@@ -1,5 +1,5 @@
 # Handling Errors
-Errors happen! A user might provide invalid input, your API might fail, or someone might misuse a command. Let's make your bot handle these gracefully.
+Errors happen! A user might provide invalid input, your API might fail, or someone might misuse a command. Let's make your bot handle these gracefully. 
 
 # Types of Errors
 Matrix.py has several built-in error types:
@@ -10,6 +10,8 @@ Matrix.py has several built-in error types:
 | `CheckError` | A check function returned `False` |
 | `CooldownError` | User hit rate limit |
 | `CommandNotFoundError` | Command doesn't exist |
+
+However, error handlers can handle any type of exception, built-in by Python, from matrix.py or any other libraries.
 
 # Bot-Level Error Handling
 Handle errors across _all_ commands:
